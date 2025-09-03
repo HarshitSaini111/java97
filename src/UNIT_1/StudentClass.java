@@ -1,3 +1,5 @@
+package UNIT_1;
+
 import java.util.Scanner;
 public class StudentClass {
     public static class Student{    // known as a class
